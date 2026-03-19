@@ -1,0 +1,4 @@
+org\acme\product\resource\ProductResource.class
+org\acme\product\entity\Product.class
+org\acme\product\repository\ProductRepository.class
+org\acme\product\service\ProductService.class
